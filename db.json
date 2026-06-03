@@ -1,0 +1,32 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "kevin@gmail.com",
+      "password": "123456"
+    },{
+        "id": "2",
+        "email": "kevin2@gmail.com",
+        "password": "123456"
+    },{
+        "id": "3",
+        "email": "kevin3@gmail.com",
+        "password": "123456"
+    }
+  ],
+
+  "products": [
+    {
+      "id": "123",
+      "img" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRUl4ZDgB0aAaD26sLNmPumSABj9CtNpuO9w&s",
+      "name": "Laptop",
+      "price": 2500
+    },
+    {
+      "id": "234",
+      "img" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW5s5_guiZNgzn9hQjwj40MLiCI49xuayPpA&s",
+      "name": "Mouse",
+      "price": 80
+    }
+  ]
+}
