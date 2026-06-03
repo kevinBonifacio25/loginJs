@@ -1,3 +1,5 @@
 node_modules/
-.idea/
 .DS_Store
+npm-debug.log*
+# Evita subir la base de datos local si prefieres que cada uno tenga la suya
+# db.json
